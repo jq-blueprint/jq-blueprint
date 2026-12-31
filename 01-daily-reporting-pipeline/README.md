@@ -11,12 +11,22 @@ Manual daily reporting is repetitive, prone to formatting errors, and consumes v
 🏗️ Architecture & Workflow
 
 FLOWCHART
-graph LR
-    A[💻 Laptop Startup] -->|Scheduled Trigger| B(⚡ Power Automate)
-    B -->|Extract & Refresh| C[📊 Power BI]
-    C -->|Clean & Format Data| D{✅ Quality Check}
-    D -->|Distribute Report| E[📧 Email / Teams]
-    D -->|Archive Log| F[📁 Timestamped Audit Folder]
+
+```mermaid
+flowchart LR
+    A[Laptop Startup] -->|Scheduled Trigger| B(Power Automate)
+    B -->|Extract & Refresh| C[Power BI]
+    C -->|Clean & Format Data| D{Quality Check}
+    D -->|Distribute Report| E[Email / Teams]
+    D -->|Archive Log| F[Timestamped Audit Folder]
+
+    style A fill:#0F172A,stroke:#10B981,stroke-width:2px,color:#FFFFFF
+    style B fill:#1E3A8A,stroke:#10B981,stroke-width:2px,color:#FFFFFF
+    style C fill:#1E3A8A,stroke:#10B981,stroke-width:2px,color:#FFFFFF
+    style D fill:#10B981,stroke:#0F172A,stroke-width:2px,color:#0F172A
+    style E fill:#0F172A,stroke:#10B981,stroke-width:2px,color:#FFFFFF
+    style F fill:#0F172A,stroke:#10B981,stroke-width:2px,color:#FFFFFF
+```
 
 Step-by-Step Breakdown
 
